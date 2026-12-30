@@ -11,16 +11,6 @@ dynamic games, control, optimization, and information theory.
 **[Blueprint](https://gametheorylib.org/blueprint/)** ·
 **[Formalized papers](https://gametheorylib.org/papers.html)**
 
-## Repositories
-
-- **[GameTheoryLib](https://github.com/GameTheoryLib/GameTheoryLib)**: the main
-  library, covering normal-form, dynamic, extensive-form, repeated, mean field,
-  coalitional, and population games, along with teams and strategic
-  communication.
-- **[papers](https://github.com/GameTheoryLib/papers)**: an archive of
-  formalized papers, each pinned to fixed versions so that it stays
-  reproducible.
-
 ## Get involved
 
 - **Use the library:** [get started](https://gametheorylib.org/start.html)
